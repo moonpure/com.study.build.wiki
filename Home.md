@@ -41,7 +41,8 @@ GeneratorServiceImpl类中生成方法,mybatis-plus-generator生成通过Mybatis
 ## 二次开发
 项目使用FreeMarker模板引擎，其它模板引擎参考FreeMarkerServiceImpl实现。也可参考mybatis-plus-generator生成逻辑。  
 生成项目的组织架构更改参考GeneratorServiceImpl。  
-项目中以简单为主，实现不足及建义望交流。 
+项目中以简单为主，实现不足、建义、交流
+[wechat](images/wechat.png) 
 # ---tag功能---
 项目中通过tag区分项目板本及功能列表
 ## tag 1.0.0
