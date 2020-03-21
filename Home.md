@@ -51,6 +51,6 @@ GeneratorServiceImpl类中生成方法,mybatis-plus-generator生成通过Mybatis
 2.数库增、删、改、分页查询.   
 3.优化mysql分页查询，传入上次最大id，查询大于id(如传入). 
 ## tag 1.1.0
-1.springcloud provider  项目生成
+1.springcloud provider  项目生成  
 2.增加cloudeureka 注册中心，方便测式cloud
 
